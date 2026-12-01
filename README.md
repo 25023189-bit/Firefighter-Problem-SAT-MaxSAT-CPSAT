@@ -1,16 +1,16 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
 # Firefighter Problem: SAT, MaxSAT & CP-SAT Solvers
 
 **Exact solving of the Firefighter Problem through propositional encodings, with bound-based preprocessing and incremental horizon search.**
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![SAT](https://img.shields.io/badge/SAT-Glucose3-orange)
+![MaxSAT](https://img.shields.io/badge/MaxSAT-EvalMaxSAT-purple)
+![CP-SAT](https://img.shields.io/badge/CP--SAT-OR--Tools-4285F4?logo=google&logoColor=white)
+![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
 
-
-
-
-
-
-&lt;/div&gt;
+</div>
 
 ## Table of Contents
 
@@ -94,7 +94,7 @@ Time is discretised as $t \in \{0,1,\dots,T\}$.
 
 The objective is to minimise $\sum_{v} b_{v,T}$.
 
-> Full details: [MODEL\_AND\_ALGORITHMS.md](https://www.google.com/search?q=MODEL_AND_ALGORITHMS.md). Reading the output files and reproducing the comparison: [`RESULTS.md`](RESULTS.md).
+> Full details: [`MODEL_AND_ALGORITHMS.md`](MODEL_AND_ALGORITHMS.md). Reading the output files and reproducing the comparison: [`RESULTS.md`](RESULTS.md).
 
 ### Preprocessing
 
@@ -335,7 +335,7 @@ The CP-SAT solver was added after the initial SAT and MaxSAT experiments.
 
 ## License
 
-This repository is published for **viewing and reference only**. Copyright © 2026 Nguyễn Kim Trung Đức and Bùi Thế Dũng. **All rights reserved.** You may not copy, modify, redistribute or use the code, or derived work, without written permission from the authors. See [LICENSE](https://www.google.com/search?q=LICENSE) for details.
+This repository is published for **viewing and reference only**. Copyright © 2026 Nguyễn Kim Trung Đức and Bùi Thế Dũng. **All rights reserved.** You may not copy, modify, redistribute or use the code, or derived work, without written permission from the authors. See [LICENSE](LICENSE) for details.
 
 The benchmark instances (`BBGRL/`) and the reference file `results-BBGRL.csv` belong to their original authors and are **not** covered by this license; obtain them from the original source.
 
